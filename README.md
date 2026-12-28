@@ -10,6 +10,10 @@ The project proves a reduction of a moving-residue prime distribution estimate $
 - [Check the exact Lean statements and validation record](docs/CHECKS.md).
 - [View the source manifest](scripts/sources.sha256) and [third-party attribution](third_party/README.md).
 
+## Petersson normalization supplement · 2026-12-28
+
+[The calibration proofs](Petersson20261228/ColumnCalibration.lean) give the exact coefficient $4\pi\Gamma(k-1)\sqrt{mn}$ on the same holomorphic rows as the spectral construction. They also give the two quadratic-form conversion factors. The new endpoint `MXPaper.mx_zero_calibrated` uses a provably equivalent form of input 7. The [supplement](Petersson20261228/README.md) explains the calculation and its scope. After the base build, run `lake env python Petersson20261228/verify.py` to compile and replay these additions.
+
 ## What tends to zero
 
 Take integers $H\to\infty$ and any integer-valued sequence $X=X(H)$ with $H\le X<2H$ eventually. All sums at a given $H$ use that **same** $X$. There is no average over shifts.

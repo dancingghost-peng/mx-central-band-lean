@@ -78,7 +78,14 @@ Use [Drappeau, Proposition 4.7, (4.23)–(4.24)](https://arxiv.org/pdf/1504.0554
 
 With Fourier coefficients $D_n$ in Drappeau's conventions, the squared BK coefficients are $2n|D_n|^2/\cosh(\pi t)$ and $(2/\pi)\Gamma(k)n|D_n|^2$ respectively. Use [the Whittaker identity](https://dlmf.nist.gov/13.18.E9) and the same row phase for both columns. Only the discrete large sieve is taken from Drappeau.
 
-**Constant check.** Comparing (4.7), (4.26) in [the author's copy](https://drappeau.perso.math.cnrs.fr/documents/divtm-siegel.pdf#page=16) with [BK (3.16)](https://arxiv.org/pdf/1706.01245#page=12) gives $4\pi\Gamma(k-1)\sqrt{mn}$ in the calibrated convention, whereas (4.26) prints $4\Gamma(k-1)\sqrt{mn}$. This is our comparison, not an author-issued correction. We rely on BK for the exact identity. An absolute factor is harmless in the large sieve. A factor growing with the level or spectral height would require a new argument.
+**Exact holomorphic normalization.** For the same row at $m,n>0$ we use
+
+$$
+\frac{2\pi^2}{k-1}B_i(m)\overline{B_i(n)}
+=4\pi\Gamma(k-1)\sqrt{mn}\,D_i(m)\overline{D_i(n)}.
+$$
+
+[The Lean supplement](../Petersson20261228/README.md) proves this row identity, the fixed-weight sum and the exact conversion of both sieve energies. It specializes the block identity to the certified physical family. The classical equality uses [Blomer–Khan (3.16)](https://arxiv.org/pdf/1706.01245#page=12). We take the Fourier convention from [Drappeau (4.7) and the adjacent display](https://arxiv.org/pdf/1504.05549) and use only (4.23)–(4.24) as large sieve inequalities. Equation (4.26) is unused. Fixed factors enter the implicit constant only in inequalities. This comparison does not assert an author-issued erratum.
 
 ## 8–9. Exact Kloosterman bound and reciprocal zeta
 
