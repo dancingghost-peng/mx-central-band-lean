@@ -1,0 +1,2 @@
+# Preserve the exact archive bytes, including the final CRLF.
+Rate.lean -text whitespace=cr-at-eol,blank-at-eol,blank-at-eof,space-before-tab

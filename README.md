@@ -10,6 +10,10 @@ The project proves a reduction of a moving-residue prime distribution estimate $
 - [Check the exact Lean statements and validation record](docs/CHECKS.md).
 - [View the source manifest](scripts/sources.sha256) and [third-party attribution](third_party/README.md).
 
+## Quantitative bound · 2026-12-28
+
+[Theorem `MXPaper.quantitative`](Quantitative20261228/Rate.lean#L61) gives $L^{1/10}|M_X|\le G(H)$ with $G(H)\to 252/s_0$ under the same 15 inputs. The bound is uniform over all shifts and modulus masks in the stated range. See the [proof and verification instructions](Quantitative20261228/README.md). After the base build, run `lake env lean Quantitative20261228/Rate.lean`.
+
 ## Petersson normalization supplement · 2026-12-28
 
 [The calibration proofs](Petersson20261228/ColumnCalibration.lean) give the exact coefficient $4\pi\Gamma(k-1)\sqrt{mn}$ on the same holomorphic rows as the spectral construction. They also give the two quadratic-form conversion factors. The new endpoint `MXPaper.mx_zero_calibrated` uses a provably equivalent form of input 7. The [supplement](Petersson20261228/README.md) explains the calculation and its scope. After the base build, run `lake env python Petersson20261228/verify.py` to compile and replay these additions.
