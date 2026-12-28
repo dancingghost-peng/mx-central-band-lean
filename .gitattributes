@@ -1,0 +1,7 @@
+src/*.lean -text
+*.md text eol=lf
+scripts/* text eol=lf
+lean-toolchain text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+third_party/* -text
